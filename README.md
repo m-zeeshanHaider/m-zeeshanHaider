@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">Hi, I'm Zeeshan Haider. I'm a Software Engineer and Certified AI Professional. I build business automations and AI agents that take repetitive work off your plate entirely. I develop truly intelligent systems that can actually reason: from invoice automations that process PDFs and follow up on payments, to voice receptionists that book appointments.</p>
+<p align="left">Hi, I'm Zeeshan Haider. I'm a Software Engineer and Certified AI Professional. I build business automations and AI agents that take repetitive work off your plate entirely. I develop intelligent systems that can actually reason: from invoice automations that process PDFs and follow up on payments, to voice receptionists that book appointments.</p>
 
 ###
 
