@@ -6,7 +6,15 @@
 
 ###
 
-<p align="left">👋 Hi, I'm Zeeshan Haider. I'm a Software Engineer and Certified AI Professional. I build production-grade AI systems that automate business processes and everyday tasks. My toolbox includes LangChain, LangGraph, LangSmith, and n8n (among others). </p>
+<p align="left">
+  
+👋 Hi, I'm Zeeshan Haider. I'm a Software Engineer and Certified AI Professional. I build production-grade AI systems that automate business processes and everyday tasks. My toolbox includes LangChain, LangGraph, LangSmith, and n8n (among others).
+
+💡 AI fascinates me, and the excitement has never worn off. Every new model and every new agent makes me want to drop what I'm doing and try it. I get to build production AI systems all day, then spend my evenings reading about the next ones. The best moment in my job comes when an idea I've been chewing on finally runs as a working system, and I will happily chase that moment all day.
+ 
+🚀 I'm working toward becoming one of the most professional AI Engineers in Pakistan, one reliable system at a time.
+
+</p>
 
 ###
 
