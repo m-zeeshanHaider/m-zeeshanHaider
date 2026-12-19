@@ -18,13 +18,6 @@
 
 ###
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/muhammad-zeeshan-haider-4b6503210/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="40" height="40" alt="linkedin logo" />
-</div>
-
-###
-
 <h3 align="left">🛠️ Technologies </h3>
 
 ###
