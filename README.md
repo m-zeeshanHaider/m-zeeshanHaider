@@ -1,5 +1,7 @@
 <img src="github_banner.png" alt="GitHub Banner" width="100%" />
 
+</br>
+
 ###
 
 <h3 align="left">💫 About Me </h3>
@@ -16,6 +18,8 @@
 
 </p>
 
+</br>
+
 ###
 
 <h3 align="left">🛠️ Technologies </h3>
@@ -25,10 +29,6 @@
 <div align="left">
   <!-- Automation platforms -->
   <img src="https://cdn.simpleicons.org/n8n" height="40" alt="n8n logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/zapier" height="40" alt="zapier logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/make" height="40" alt="make logo" />
   <img width="12" />
   <!-- AI models & agent frameworks -->
   <img src="https://cdn.simpleicons.org/anthropic" height="40" alt="anthropic logo" />
